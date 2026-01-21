@@ -6,7 +6,7 @@ using Weather.Api.Data.Entities;
 
 namespace Weather.Api.Services
 {
-    public class JwtTokenService
+    public class JwtTokenService : IJwtTokenService
     {
         private readonly IConfiguration _config;
 
@@ -41,5 +41,5 @@ namespace Weather.Api.Services
 
             return new JwtSecurityTokenHandler().WriteToken(token);
         }
-    };
+    }
 }
